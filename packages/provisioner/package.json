@@ -1,0 +1,30 @@
+{
+  "name": "@clawciam/provisioner",
+  "version": "0.1.0",
+  "description": "Stand up and maintain a Microsoft Entra External ID (CIAM) tenant via Microsoft Graph. Idempotent. Zero portal clicks.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "clawciam-provisioner": "./dist/cli.js"
+  },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@clawciam/core": "0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.5",
+    "@types/node": "^20.16.10"
+  },
+  "engines": { "node": ">=20" }
+}

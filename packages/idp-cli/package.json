@@ -1,0 +1,27 @@
+{
+  "name": "@clawciam/idp-cli",
+  "version": "0.1.0",
+  "description": "CLI to add/remove/list CIAM Identity Providers via Microsoft Graph. No portal clicks.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": { "clawciam": "./dist/cli.js" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@clawciam/core": "0.1.0",
+    "@clawciam/provisioner": "0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.5",
+    "@types/node": "^20.16.10"
+  },
+  "engines": { "node": ">=20" }
+}

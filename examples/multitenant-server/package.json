@@ -1,0 +1,14 @@
+{
+  "name": "clawciam-example-aisle-multitenant",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Example: validate tokens from N retailer CIAM tenants in one Express app.",
+  "dependencies": {
+    "@clawciam/server": "0.1.0",
+    "express": "^4.21.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
